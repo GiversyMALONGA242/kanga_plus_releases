@@ -37,7 +37,8 @@ https://kangaplus.luceflow.workers.dev/api/download?tag=latest
 
 ## Informations
 
-- Version actuelle : v1.0
-- Taille : ~45 Mo
+- Version actuelle : v1.0 (build correctif : demarrage MaterialApp + splash noir)
+- Taille : ~48,9 Mo
+- Empreinte SHA-256 : 17DFDD4EF44505CE711ACF484C198C7FB6FAB6C5081EB1DB42C66D05B1502D3B
 - Plateforme : Android 13+
 - Application : controle parental et protection numerique
