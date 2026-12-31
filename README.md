@@ -16,7 +16,7 @@ Le Worker interroge ce depot et redirige (302) vers le fichier `.apk` le plus re
 
 ```
 kanga_plus_releases/
-├── app-release.apk      # Derniere version de production (v1.2.5)
+├── app-release.apk      # Derniere version de production (v1.2.6)
 ├── update.json          # Manifeste de version lu par l'application (auto-mise a jour)
 └── README.md
 ```
@@ -27,8 +27,8 @@ L'application installee verifie automatiquement `update.json` au demarrage (puis
 
 ```json
 {
-  "version": "1.2.5",
-  "version_code": 5,
+  "version": "1.2.6",
+  "version_code": 6,
   "download_url": "https://kangaplus.luceflow.workers.dev/api/download?tag=latest"
 }
 ```
@@ -38,7 +38,7 @@ et ouvre le lien de telechargement de l'APK.
 
 ## Workflow de publication
 
-1. Incrementer `version` dans `pubspec.yaml` (ex: `1.2.5+5`)
+1. Incrementer `version` dans `pubspec.yaml` (ex: `1.2.6+6`)
 2. Generer l'APK de release (`flutter build apk --release`)
 3. Renommer le fichier : `app-release.apk` et le pousser a la racine de `main`
 4. Mettre a jour `update.json` (version, version_code) et le pousser dans le meme commit
@@ -54,8 +54,8 @@ https://kangaplus.luceflow.workers.dev/api/download?tag=latest
 
 ## Informations
 
-- Version actuelle : v1.2.5 (minSdk 26, onboarding conditionnel, rules PIN/password)
-- Taille : ~49,6 Mo
-- Empreinte SHA-256 : 0548E102D016866F2BB13CFFC8C50EEC7B3F678F7F2C436ADC141A5DB2AC4217
+- Version actuelle : v1.2.6 (correctif blocage applications, filtres rapides Adulte/Paris avec garde-fous)
+- Taille : ~49,6 Mo (52 038 871 octets)
+- Empreinte SHA-256 : 079491734E5D05C0642DFDA48C3D598C9F4D5274C5F5D9A034D974276265E413
 - Plateforme : Android 8.0+ (minSdk 26, targetSdk 36)
 - Application : controle parental et protection numerique

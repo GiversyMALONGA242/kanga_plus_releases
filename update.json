@@ -1,7 +1,7 @@
 {
-  "version": "1.2.5",
-  "version_code": 5,
+  "version": "1.2.6",
+  "version_code": 6,
   "download_url": "https://kangaplus.luceflow.workers.dev/api/download?tag=latest",
   "published_at": "2026-12-31",
-  "notes": "Version 1.2.5 avec minSdk 26, onboarding 2 étapes (Accessibilité → Paramètres appli), blocage d'applications par polling continu, règles PIN corrigées, boutons de filtre rapide Adulte et Sites de Paris avec garde-fous."
+  "notes": "Version 1.2.6 : correctif du blocage des applications (synchronisation des listes vers le service natif + surveillance continue du premier plan), boutons de filtre rapide Adulte et Sites de Paris avec garde-fous, onboarding 2 étapes."
 }
