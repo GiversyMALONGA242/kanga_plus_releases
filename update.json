@@ -3,5 +3,5 @@
   "version_code": 4,
   "download_url": "https://kangaplus.luceflow.workers.dev/api/download?tag=latest",
   "published_at": "2026-12-31",
-  "notes": "Correction du plantage/ANR au démarrage, onboarding bloquant au premier lancement, chargement des applications en arrière-plan, recherche d'applications dans l'onglet Apps."
+  "notes": "Correction du plantage/ANR au démarrage, onboarding bloquant au premier lancement, chargement des applications en arrière-plan, recherche d'applications dans l'onglet Apps, corrections sécurité Onglet Sécurité."
 }
