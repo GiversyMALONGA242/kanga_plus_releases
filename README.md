@@ -56,6 +56,6 @@ https://kangaplus.luceflow.workers.dev/api/download?tag=latest
 
 - Version actuelle : v1.2.5 (minSdk 26, onboarding conditionnel, rules PIN/password)
 - Taille : ~49,6 Mo
-- Empreinte SHA-256 : D3D2FB2CBF29B8F047EA5274AD4A429E2522944ED5928D2202A57C7116F39AB3
-- Plateforme : Android 8.0+ (API 26)
+- Empreinte SHA-256 : 18BC9A914D1758C84066FD3F46B35EB51DD4678EE3744DAA992A21709DA519E4
+- Plateforme : Android 8.0+ (minSdk 26, targetSdk 36)
 - Application : controle parental et protection numerique
