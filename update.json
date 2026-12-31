@@ -1,6 +1,6 @@
 {
-  "version": "1.2.1",
-  "version_code": 5,
+  "version": "1.2.2",
+  "version_code": 6,
   "download_url": "https://kangaplus.luceflow.workers.dev/api/download?tag=latest",
   "published_at": "2026-12-31",
   "notes": "Corrections sécurité Onglet Sécurité (blocage sans PIN, vérification PIN ajout/retrait), onboarding bloquant, chargement des applications en arrière-plan, recherche d'applications."

@@ -16,7 +16,7 @@ Le Worker interroge ce depot et redirige (302) vers le fichier `.apk` le plus re
 
 ```
 kanga_plus_releases/
-├── app-release.apk      # Derniere version de production (v1.2.1)
+├── app-release.apk      # Derniere version de production (v1.2.2)
 ├── update.json          # Manifeste de version lu par l'application (auto-mise a jour)
 └── README.md
 ```
@@ -27,8 +27,8 @@ L'application installee verifie automatiquement `update.json` au demarrage (puis
 
 ```json
 {
-  "version": "1.2.1",
-  "version_code": 5,
+  "version": "1.2.2",
+  "version_code": 6,
   "download_url": "https://kangaplus.luceflow.workers.dev/api/download?tag=latest"
 }
 ```
@@ -54,8 +54,8 @@ https://kangaplus.luceflow.workers.dev/api/download?tag=latest
 
 ## Informations
 
-- Version actuelle : v1.2.1 (corrections sécurité Onglet Sécurité, onboarding bloquant, applications chargées en arrière-plan, recherche d'applications)
+- Version actuelle : v1.2.2 (corrections sécurité Onglet Sécurité, fusion domaines défaut+perso, onboarding bloquant, applications chargées en arrière-plan, recherche d'applications)
 - Taille : ~49,6 Mo (52 042 407 octets)
-- Empreinte SHA-256 : 2CBADF9DD9160587BD52F1384AAE1F6D9328E771F556A99A5B763349ACE184E0
+- Empreinte SHA-256 : BCB7BFA02DA3E3F28A15907E6ED682C592BA6261918173AE3304396963D190D5
 - Plateforme : Android 13+ (minSdk 24, targetSdk 36)
 - Application : controle parental et protection numerique
