@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
-  "version_code": 4,
+  "version": "1.2.1",
+  "version_code": 5,
   "download_url": "https://kangaplus.luceflow.workers.dev/api/download?tag=latest",
   "published_at": "2026-12-31",
-  "notes": "Correction du plantage/ANR au démarrage, onboarding bloquant au premier lancement, chargement des applications en arrière-plan, recherche d'applications dans l'onglet Apps, corrections sécurité Onglet Sécurité."
+  "notes": "Corrections sécurité Onglet Sécurité (blocage sans PIN, vérification PIN ajout/retrait), onboarding bloquant, chargement des applications en arrière-plan, recherche d'applications."
 }
