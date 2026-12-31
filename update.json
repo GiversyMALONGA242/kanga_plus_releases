@@ -1,7 +1,7 @@
 {
-  "version": "1.2.6",
-  "version_code": 6,
+  "version": "1.2.7",
+  "version_code": 7,
   "download_url": "https://kangaplus.luceflow.workers.dev/api/download?tag=latest",
   "published_at": "2026-12-31",
-  "notes": "Version 1.2.6 : correctif du blocage des applications (synchronisation des listes vers le service natif + surveillance continue du premier plan), boutons de filtre rapide Adulte et Sites de Paris avec garde-fous, onboarding 2 étapes."
+  "notes": "Version 1.2.7 : suppression d'un site ou d'une application reellement effective (plus aucune liste par defaut codee en dur cote natif), reseaux sociaux retires des sites bloques par defaut, activation/desactivation anti-desinstallation corrigee."
 }
