@@ -16,7 +16,7 @@ Le Worker interroge ce depot et redirige (302) vers le fichier `.apk` le plus re
 
 ```
 kanga_plus_releases/
-├── app-release.apk      # Derniere version de production (v1.2.4)
+├── app-release.apk      # Derniere version de production (v1.2.5)
 ├── update.json          # Manifeste de version lu par l'application (auto-mise a jour)
 └── README.md
 ```
@@ -27,7 +27,7 @@ L'application installee verifie automatiquement `update.json` au demarrage (puis
 
 ```json
 {
-  "version": "1.2.4",
+  "version": "1.2.5",
   "version_code": 5,
   "download_url": "https://kangaplus.luceflow.workers.dev/api/download?tag=latest"
 }
@@ -38,11 +38,11 @@ et ouvre le lien de telechargement de l'APK.
 
 ## Workflow de publication
 
-1. Incrementer `version` dans `pubspec.yaml` (ex: `1.2.4+1`)
+1. Incrementer `version` dans `pubspec.yaml` (ex: `1.2.5+5`)
 2. Generer l'APK de release (`flutter build apk --release`)
 3. Renommer le fichier : `app-release.apk` et le pousser a la racine de `main`
-3. Mettre a jour `update.json` (version, version_code) et le pousser dans le meme commit
-4. La vitrine et les applications detectent automatiquement la nouvelle version
+4. Mettre a jour `update.json` (version, version_code) et le pousser dans le meme commit
+5. La vitrine et les applications detectent automatiquement la nouvelle version
 
 ## Telechargement direct
 
@@ -54,8 +54,8 @@ https://kangaplus.luceflow.workers.dev/api/download?tag=latest
 
 ## Informations
 
-- Version actuelle : v1.2.4 (nouvelle version 1.2.4+1 avec corrections de sécurité et stabilité)
-- Taille : ~49,6 Mo (52 042 407 octets)
-- Empreinte SHA-256 : 80DE46D045480CDB8990E1B289F398820BF17FE7607A8E34483B939525CBFA7A
-- Plateforme : Android 13+ (minSdk 24, targetSdk 36)
+- Version actuelle : v1.2.5 (minSdk 26, onboarding conditionnel, rules PIN/password)
+- Taille : ~49,6 Mo
+- Empreinte SHA-256 : D3D2FB2CBF29B8F047EA5274AD4A429E2522944ED5928D2202A57C7116F39AB3
+- Plateforme : Android 8.0+ (API 26)
 - Application : controle parental et protection numerique

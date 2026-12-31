@@ -1,7 +1,7 @@
 {
-  "version": "1.2.4",
+  "version": "1.2.5",
   "version_code": 5,
   "download_url": "https://kangaplus.luceflow.workers.dev/api/download?tag=latest",
   "published_at": "2026-12-31",
-  "notes": "Nouvelle version 1.2.4+1 avec corrections de sécurité et stabilité."
+  "notes": "Version 1.2.5 avec minSdk 26, onboarding conditionnel selon sdkInt, règles PIN/password corrigées."
 }
